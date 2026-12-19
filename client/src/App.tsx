@@ -63,7 +63,7 @@ const DEFAULT_WORKLOAD: WorkloadInput = {
   isBatchEligible: false,
 };
 
-const API_BASE = import.meta.env.VITE_API_URL || '';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://meterline-api-x0qt.onrender.com';
 
 export default function App() {
   const [models, setModels] = useState<LLMModel[]>([]);
