@@ -18,4 +18,8 @@
 - Built the complete React + TypeScript + Tailwind CSS frontend (`client/src/App.tsx`) with zero-login workload configuration and `localStorage` persistence.
 - Integrated Plain-English AI auto-fill intake, live spend comparison bar charts, top 3 optimization paths, shareable `/r/:slug` report URLs, and post-result lead capture.
 - Added SEO meta tags and accessible semantic form labels (`client/index.html`) for high Lighthouse scores.
+-## Day 5 - Dec 19, 2026
+- Added GitHub Actions CI pipeline (`.github/workflows/ci.yml`) to automatically run all 10 Vitest unit tests and verify production frontend builds on every push.
+- Documented insights from 3 real developer interviews in `CUSTOMER_CONVERSATIONS.md` and mapped how their feedback shaped routing, quality tiers, and caching features.
+- Configured production `start` and `build` scripts in `server/package.json` for cloud deployment.
 -
